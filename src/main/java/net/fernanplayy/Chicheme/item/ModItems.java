@@ -12,7 +12,9 @@ public class ModItems {
             DeferredRegister.create(ForgeRegistries.ITEMS, Chicheme.MOD_ID);
 
     public static final RegistryObject<Item> MONSTER = ITEMS.register("monster",
-            () -> new Item(new Item.Properties()));
+            () -> new Bebidas(new Item.Properties().food(ModFoods.MONSTER)));
+    public static final RegistryObject<Item> VASO_SIUMAI = ITEMS.register("vaso_siumai",
+            () -> new Item(new Item.Properties().food(ModFoods.VASO_SIUMAI)));
 
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);

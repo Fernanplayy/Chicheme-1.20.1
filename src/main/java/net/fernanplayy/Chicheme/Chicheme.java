@@ -46,6 +46,7 @@ public class Chicheme {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
             event.accept(ModItems.MONSTER);
+            event.accept(ModItems.VASO_SIUMAI);
         }
     }
 
