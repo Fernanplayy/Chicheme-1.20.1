@@ -1,4 +1,8 @@
 {
   "item.chicheme.monster": "Monster Verde",
-  "item.chicheme.vaso_siumai": "Vaso de siumais"
+  "item.chicheme.vaso_siumai": "Vaso de siumais",
+
+  "block.chicheme.hojaldre_salchicha": "Hojaldres con salchicha guisada",
+
+  "creativetab.chicheme_tab": "Chicheme"
 }

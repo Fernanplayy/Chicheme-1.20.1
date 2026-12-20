@@ -14,5 +14,9 @@ public class ModFoods {
 
     public static final FoodProperties VASO_SIUMAI = new FoodProperties.Builder().nutrition(6)
             .saturationMod(0.8f)
-            .effect(() -> new MobEffectInstance(MobEffects.HEAL, 5),1).build();
+            .effect(() -> new MobEffectInstance(MobEffects.HEAL, 1),1).build();
+
+    public static final FoodProperties HOJALDRE_SALCHICHA = new FoodProperties.Builder().nutrition(14) //7 muslitos
+            .saturationMod(0.8f)
+            .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 3600), 1).build();
 }

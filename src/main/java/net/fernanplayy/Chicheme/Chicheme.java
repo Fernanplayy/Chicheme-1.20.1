@@ -1,6 +1,8 @@
 package net.fernanplayy.Chicheme;
 
 import com.mojang.logging.LogUtils;
+import net.fernanplayy.Chicheme.block.ModBlocks;
+import net.fernanplayy.Chicheme.item.ModCreativeModTabs;
 import net.fernanplayy.Chicheme.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
@@ -27,7 +29,10 @@ public class Chicheme {
     {
         IEventBus modEventBus = context.getModEventBus();
 
+        ModCreativeModTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
